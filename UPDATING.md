@@ -58,9 +58,9 @@ and anything dated in a future month gets an "Upcoming" label that disappears on
 
 Add to `courses:` or `guest_lectures:` (newest first), following the existing pattern.
 
-## Add an award, fellowship, or grant — `_data/awards.yml`
+## Add a grant — `_data/awards.yml`
 
-`honors:` appear in the About section; `grants:` appear in the Research section under "Funded Research".
+Grants appear in the Research section under "Funded Research".
 
 ## Update "Upcoming" — `_data/news.yml`
 
@@ -71,9 +71,11 @@ whole list disappears if nothing upcoming remains. Use `*asterisks*` for italics
 ## Research projects, service, memberships, skills
 
 - Projects: `_data/projects.yml` (`current: true` → main list; otherwise "Earlier research")
-- Education, service, memberships, skills: `_data/about.yml`
+- Education, awards, service, memberships and skills are intentionally not shown on the site.
 
-## Add academic profile links — `_data/profile.yml`
+## Change the photo or add academic profile links — `_data/profile.yml`
+
+- Photo: upload a new image to `assets/img/` (square works best, about 480×480 px) and set `photo:` to its file name. Set `photo: ""` to hide it.
 
 - Profiles: paste full URLs into `google_scholar`, `orcid`, `researchgate`, `linkedin` or `university_profile`. Links appear in the Contact section; blank ones stay hidden.
 

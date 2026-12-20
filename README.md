@@ -13,9 +13,9 @@ The site is a single scrolling page (`index.html`). Each section is its own file
 
 | Section | File | Content source |
 |---|---|---|
-| Intro | `_includes/sections/hero.html` | text in the file |
+| Intro | `_includes/sections/hero.html` | text in the file; photo set in `_data/profile.yml` |
 | Upcoming (rose band) | `_includes/sections/upcoming.html` | `_data/news.yml` |
-| About | `_includes/sections/about.html` | bio text in the file; `_data/about.yml`, `_data/awards.yml` |
+| About | `_includes/sections/about.html` | bio text in the file |
 | Research | `_includes/sections/research.html` | text in the file; `_data/projects.yml`, `_data/awards.yml` (grants), reports in `_data/publications.yml` |
 | Publications | `_includes/sections/publications.html` | `_data/publications.yml`, `_data/presentations.yml` |
 | Teaching | `_includes/sections/teaching.html` | `_data/teaching.yml` |

@@ -2,6 +2,9 @@
 <section class="hero" id="top">
   <div class="container hero-grid">
     <div class="hero-title">
+      {% if p.photo and p.photo != "" %}
+      <img class="portrait" src="{{ '/assets/img/' | append: p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="160" height="160">
+      {% endif %}
       <p class="kicker">{{ p.position }} · Social Work</p>
       <h1 class="display">{{ p.name }}</h1>
       <p class="hero-sub"><em>{{ p.department }}, {{ p.institution }}</em></p>

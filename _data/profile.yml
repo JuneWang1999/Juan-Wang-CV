@@ -6,6 +6,10 @@ position: "PhD Student"
 department: "College of Social Work"
 institution: "University of South Carolina"
 email: "JW251@email.sc.edu"
+# Headshot shown in a small circle at the top of the page (file in assets/img/).
+# Leave blank ("") to hide it.
+photo: "juan-wang.jpg"
+
 office_address: "1512 Pendleton St., Columbia, SC 29208"   # Institutional address, as listed on your CV.
 
 # Academic profiles. PLACEHOLDERS: none were provided in your materials.
