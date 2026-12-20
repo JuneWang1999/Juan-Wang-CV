@@ -99,6 +99,8 @@ p { margin: 0 0 1em; }
 .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; border-top: 3px solid var(--accent); }
 .card p { color: var(--ink-soft); font-size: .98rem; margin: 0; }
+.card h3 { margin: 0; }
+.card-grid .card { display: flex; align-items: center; padding: 1.4rem 1.5rem; }
 @media (max-width: 900px) { .card-grid { grid-template-columns: 1fr; } }
 
 /* ---------- Page header ---------- */
