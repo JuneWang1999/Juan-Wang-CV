@@ -1,0 +1,28 @@
+<section class="section section-alt" id="teaching" aria-labelledby="teaching-title">
+  <div class="container">
+    <div class="split">
+      <div class="split-head">
+        <h2 class="display-2" id="teaching-title">Teaching</h2>
+      </div>
+      <div class="split-body">
+        <p class="lede">I teach research methods and quantitative analysis to social work and social science students.</p>
+        {% comment %}PLACEHOLDER: add a sentence or two about your teaching interests or approach here, if you like.{% endcomment %}
+        <div class="courses">
+          {% for c in site.data.teaching.courses %}
+          <article class="course">
+            <p class="label">{{ c.term }} · {{ c.role }}</p>
+            <h3 class="item-title serif-lg">{{ c.course }}</h3>
+            <p class="muted">{{ c.context }}<br>{{ c.institution }}</p>
+          </article>
+          {% endfor %}
+        </div>
+        <h3 class="label-head">Guest Lectures</h3>
+        <ul class="plain">
+          {% for g in site.data.teaching.guest_lectures %}
+          <li><span class="item-title">{{ g.title }}</span><span class="muted">{{ g.institution }} · {{ g.date }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

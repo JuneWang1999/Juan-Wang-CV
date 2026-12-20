@@ -7,8 +7,6 @@
 # When a paper moves from "under review" to "in press", just change its status.
 # ---------------------------------------------------------------
 
-# Entries marked "featured: true" appear on the home page.
-
 # --- Peer-reviewed: published ---------------------------------
 - status: published
   authors: "Wang, J., Shapiro, C. J., Collier, T., & Sharp, J."
@@ -18,7 +16,6 @@
   volume: "47"
   pages: "e70087"
   doi: "10.1002/imhj.70087"
-  featured: true
 
 # --- Peer-reviewed: in press ----------------------------------
 - status: in_press
@@ -26,7 +23,6 @@
   year: "in press"
   title: "Adverse childhood experiences, child behavioral problems, and child care–related work disruptions: Variations by family structures"
   venue: "Families in Society: The Journal of Contemporary Social Services"
-  featured: true
   doi: ""   # PLACEHOLDER: add DOI when available
 
 - status: in_press
@@ -34,7 +30,6 @@
   year: "in press"
   title: "Expulsion in center-based child care: Center-level reporting and associated factors based on the 2012 and 2019 National Survey of Early Care and Education"
   venue: "Early Childhood Education Journal"
-  featured: true
   doi: ""   # PLACEHOLDER: add DOI when available
 
 # --- Under review ---------------------------------------------

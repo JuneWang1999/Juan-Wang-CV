@@ -1,51 +1,14 @@
 ---
 layout: default
-title: Home
 ---
-{% assign p = site.data.profile %}
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-text">
-      <p class="eyebrow">{{ p.position }} · {{ p.department }}, {{ p.institution }}</p>
-      <h1>{{ p.name }}<span class="cred">, {{ p.credentials }}</span></h1>
-      <p class="lead">I study how early care and education can become more inclusive for young children and for the adults who care for them. My research examines why children are expelled or suspended from child care, and how support for early childhood educators and families can help prevent it.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Explore my research</a>
-        <a class="btn btn-ghost" href="{{ '/publications/' | relative_url }}">View publications</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <h2 class="section-title">Research focus</h2>
-    <div class="card-grid">
-      <article class="card"><h3>Exclusionary discipline in early care</h3></article>
-      <article class="card"><h3>Early childhood workforce well&#8209;being</h3></article>
-      <article class="card"><h3>Parenting supports</h3></article>
-    </div>
-    <p class="more-link"><a href="{{ '/research/' | relative_url }}">More about my research &rarr;</a></p>
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="container two-col" id="home-lower">
-    <div id="upcoming">
-      <h2 class="section-title">Upcoming</h2>
-      <ul class="news">
-        {% for n in site.data.news %}
-        <li data-month="{{ n.month }}"><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
-        {% endfor %}
-      </ul>
-    </div>
-    <div>
-      <h2 class="section-title">Featured publications</h2>
-      {% assign featured = site.data.publications | where: "featured", true %}
-      <ul class="cite-list featured">
-        {% for pub in featured %}{% include citation.html pub=pub %}{% endfor %}
-      </ul>
-      <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications &amp; presentations &rarr;</a></p>
-    </div>
-  </div>
-</section>
+{% comment %}
+The whole site is this one page. Each section lives in _includes/sections/.
+Reorder the lines below to reorder the page; delete a line to hide a section.
+{% endcomment %}
+{% include sections/hero.html %}
+{% include sections/upcoming.html %}
+{% include sections/about.html %}
+{% include sections/research.html %}
+{% include sections/publications.html %}
+{% include sections/teaching.html %}
+{% include sections/contact.html %}

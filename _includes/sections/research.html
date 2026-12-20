@@ -1,0 +1,53 @@
+<section class="section section-alt" id="research" aria-labelledby="research-title">
+  <div class="container">
+    <div class="split">
+      <div class="split-head">
+        <h2 class="display-2" id="research-title">Research</h2>
+      </div>
+      <div class="split-body prose">
+        <p class="lede">Expulsion and suspension remove young children from early learning at a critical point in their development.</p>
+        <p>My work examines these exclusionary practices alongside the conditions that shape them: educator well-being, access to professional support, program climate, and the adversity that children and families carry with them. I use national survey data, mixed methods, and systematic reviews and meta-analyses, with the aim of informing child and family policy and practice.</p>
+      </div>
+    </div>
+
+    <h3 class="script center focus-head">Research focus</h3>
+    <ol class="focus">
+      <li><span class="num">01</span><span class="focus-title">Exclusionary discipline in early care</span></li>
+      <li><span class="num">02</span><span class="focus-title">Early childhood workforce well&#8209;being</span></li>
+      <li><span class="num">03</span><span class="focus-title">Parenting supports</span></li>
+    </ol>
+
+    <div class="two-col">
+      <div>
+        <h3 class="label-head">Funded Research</h3>
+        {% for g in site.data.awards.grants %}
+        <div class="grant">
+          <p class="muted small">{{ g.name }} ({{ g.role }}) · {{ g.amount }} · {{ g.years }}</p>
+          <p class="item-title serif-lg">{{ g.project }}</p>
+        </div>
+        {% endfor %}
+        <h3 class="label-head">Engaged Scholarship</h3>
+        <ul class="cite-list">
+          {% assign reports = site.data.publications | where: "status", "report" %}
+          {% for pub in reports %}{% include citation.html pub=pub %}{% endfor %}
+        </ul>
+      </div>
+      <div>
+        <h3 class="label-head">Research Projects</h3>
+        <ul class="plain">
+          {% for pr in site.data.projects %}{% if pr.current %}
+          <li><span class="item-title">{{ pr.title }}</span><span class="muted">{{ pr.role }} · PI: {{ pr.pi }} · {{ pr.years }}<br>{{ pr.org }}</span></li>
+          {% endif %}{% endfor %}
+        </ul>
+        <details class="more">
+          <summary>Earlier research</summary>
+          <ul class="plain">
+            {% for pr in site.data.projects %}{% unless pr.current %}
+            <li><span class="item-title">{{ pr.title }}</span><span class="muted">{{ pr.role }} · PI: {{ pr.pi }} · {{ pr.years }}<br>{{ pr.org }}</span></li>
+            {% endunless %}{% endfor %}
+          </ul>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>

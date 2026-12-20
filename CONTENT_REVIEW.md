@@ -26,15 +26,15 @@ short bio and the CV (dated 12/18); nothing was added from outside sources.
 | Google Scholar, ORCID, ResearchGate, LinkedIn, university profile URLs | `_data/profile.yml` → `profiles:` (hidden until filled) |
 | DOIs for the two in-press articles (*Families in Society*; *Early Childhood Education Journal*) | `doi:` fields in `_data/publications.yml` |
 | Public link to the SC Department of Social Services report, if one exists | `url:` field in `_data/publications.yml` |
-| Teaching statement or teaching interests (optional) | marked comment in `teaching.html` |
-| Advisor or mentor, dissertation topic (optional, not in materials) | `about.html` / `research.html` |
+| Teaching statement or teaching interests (optional) | marked comment in `_includes/sections/teaching.html` |
+| Advisor or mentor, dissertation topic (optional, not in materials) | `_includes/sections/about.html` / `research.html` |
 
 ## 4. Editorial decisions
 
 - **Pronouns.** "She/her" follows the wording of your short bio. It is stored in `_data/profile.yml` but not currently displayed.
 - **Private information.** Your **cell phone number** appears nowhere on the site. The CV included no home address. The site shows only your university email and the College of Social Work's mailing address (1512 Pendleton St.), as listed on your CV. Delete `office_address` in `_data/profile.yml` if you'd prefer not to show it.
 - **No separate Professional Experience section, as you asked.** Research assistantships appear on the Research page as research projects. The two social work internships (2019 and 2022) are not shown.
-- **Per your requests:** no downloadable CV, no headshot, and manuscripts in progress are not shown (they were also removed from the data files, since a public repository would expose them). The home page features the published article and both in-press articles.
-- **Combined sections.** Publications and presentations share a page. Honors, service, memberships and skills sit on About.
-- **Home page "Upcoming" list** shows only upcoming work (SSWR January 2027, SRCD April 2027), drawn from the CV. Items hide themselves once their month has passed.
-- **Short bio on About.** Your bio is reproduced almost verbatim as a copy-ready "Short bio" box, changing only "positive parenting program" to "programs". Please confirm or revert this change.
+- **Per your requests:** no downloadable CV, no headshot, and manuscripts in progress are not shown (they were also removed from the data files, since a public repository would expose them).
+- **Single-page layout.** All sections sit on one scrolling page (Intro, Upcoming, About, Research, Publications, Teaching, Contact), styled after the reference site you shared, with light blue in place of its gold accents.
+- **"Upcoming" band** shows only upcoming work (SSWR January 2027, SRCD April 2027), drawn from the CV. Items hide themselves once their month has passed.
+- **About bio.** Rewritten in the first person as a concise, polished bio drawn from your short bio and CV. It keeps your own wording about your "background in early childhood education systems across diverse cultural contexts" (see item 3 above). If you prefer the third person ("Juan Wang is…"), the text is in `_includes/sections/about.html`.

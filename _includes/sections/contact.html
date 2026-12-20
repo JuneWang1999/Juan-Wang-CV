@@ -1,0 +1,12 @@
+{% assign p = site.data.profile %}
+<section class="band band-terracotta" id="contact" aria-labelledby="contact-title">
+  <div class="container narrow center">
+    <h2 class="display-2" id="contact-title">Let's connect</h2>
+    <p class="contact-lede">I welcome conversations about research collaboration, early childhood policy and practice, and academic opportunities.</p>
+    <p><a class="btn btn-light" href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+    <p class="contact-address">{{ p.department }}, {{ p.institution }}<br>{{ p.office_address }}</p>
+    {% capture links %}{% include profile-links.html %}{% endcapture %}
+    {% assign links_stripped = links | strip %}
+    {% if links_stripped != "" %}<p class="profile-links">{{ links }}</p>{% endif %}
+  </div>
+</section>

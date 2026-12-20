@@ -9,16 +9,19 @@ Built with [Jekyll](https://jekyllrb.com/), which GitHub Pages builds automatica
 
 ## Site structure
 
-| Page | File | Content source |
-|---|---|---|
-| Home | `index.html` | `_data/news.yml`, featured publications |
-| About | `about.html` | `_data/about.yml`, `_data/awards.yml` |
-| Research | `research.html` | `_data/projects.yml`, `_data/awards.yml` (grants) |
-| Publications & Presentations | `publications.html` | `_data/publications.yml`, `_data/presentations.yml` |
-| Teaching | `teaching.html` | `_data/teaching.yml` |
-| Contact | `contact.html` | `_data/profile.yml` |
+The site is a single scrolling page (`index.html`). Each section is its own file in `_includes/sections/`, and the top menu scrolls smoothly to each one.
 
-Name, email and profile links: `_data/profile.yml`. Navigation: `_data/navigation.yml`. Colours and fonts: top of `assets/css/style.css`.
+| Section | File | Content source |
+|---|---|---|
+| Intro | `_includes/sections/hero.html` | text in the file |
+| Upcoming (rose band) | `_includes/sections/upcoming.html` | `_data/news.yml` |
+| About | `_includes/sections/about.html` | bio text in the file; `_data/about.yml`, `_data/awards.yml` |
+| Research | `_includes/sections/research.html` | text in the file; `_data/projects.yml`, `_data/awards.yml` (grants), reports in `_data/publications.yml` |
+| Publications | `_includes/sections/publications.html` | `_data/publications.yml`, `_data/presentations.yml` |
+| Teaching | `_includes/sections/teaching.html` | `_data/teaching.yml` |
+| Contact (terracotta band) | `_includes/sections/contact.html` | `_data/profile.yml` |
+
+To reorder or hide sections, edit the list in `index.html`. Menu items: `_data/navigation.yml`. Colours and fonts: the top of `assets/css/style.css`.
 
 ## Publishing on GitHub Pages
 

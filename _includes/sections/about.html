@@ -1,0 +1,51 @@
+{% assign a = site.data.about %}
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="split">
+      <div class="split-head">
+        <h2 class="display-2" id="about-title">About</h2>
+      </div>
+      <div class="split-body prose">
+        <p class="lede">I'm a PhD student in the College of Social Work at the University of South Carolina, and my work centers on one question: how can early care and education include every young child?</p>
+        <p>My research focuses on expulsion and suspension in early childhood programs and on the conditions that shape these practices, especially the well-being of early childhood educators and the professional supports available to them, including home-based child care providers. I am also interested in infant and early childhood mental health consultation, adverse childhood experiences, and parenting supports for families. I draw on national survey data, mixed methods, and systematic reviews to inform child and family policy and practice.</p>
+        <p>I bring a background in early childhood education systems across diverse cultural contexts, along with expertise in children's social-emotional development and family parenting. I earned my MSW in social policy from Renmin University of China in 2023 and my BSW from Northwest A&amp;F University in 2021.</p>
+        <p>At USC, I contribute to research and evaluation projects at the Institute for Families in Society, and I have co-taught research methods in the Master of Social Work program.</p>
+      </div>
+    </div>
+
+    <div class="facts">
+      <div class="fact-col">
+        <h3 class="label-head">Education</h3>
+        <ul class="plain">
+          {% for e in a.education %}
+          <li><span class="item-title">{{ e.degree }}</span><span class="muted">{{ e.school }} · {{ e.year }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="fact-col">
+        <h3 class="label-head">Honors &amp; Awards</h3>
+        <ul class="plain">
+          {% for h in site.data.awards.honors %}
+          <li><span class="item-title">{{ h.name }}</span><span class="muted">{{ h.org }} · {{ h.years }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="fact-col">
+        <h3 class="label-head">Service</h3>
+        <ul class="plain">
+          {% for s in a.service %}
+          <li><span class="item-title">{{ s.text }}</span><span class="muted">{{ s.years }}</span></li>
+          {% endfor %}
+        </ul>
+        <h3 class="label-head">Memberships</h3>
+        <ul class="plain compact">
+          {% for m in a.memberships %}<li>{{ m }}</li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+
+    <dl class="skills">
+      {% for s in a.skills %}<div><dt class="label-head">{{ s.label }}</dt><dd>{{ s.text }}</dd></div>{% endfor %}
+    </dl>
+  </div>
+</section>

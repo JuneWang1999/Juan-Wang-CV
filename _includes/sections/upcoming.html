@@ -1,0 +1,16 @@
+{% comment %}Upcoming work, from _data/news.yml. Items hide themselves after their month ends (see assets/js/main.js).{% endcomment %}
+{% if site.data.news.size > 0 %}
+<section class="band band-rose" id="upcoming" aria-labelledby="upcoming-title">
+  <div class="container narrow center">
+    <h2 class="script" id="upcoming-title">Upcoming</h2>
+    <ul class="upcoming">
+      {% for n in site.data.news %}
+      <li data-month="{{ n.month }}">
+        <span class="label">{{ n.date }}</span>
+        <p>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% assign p = site.data.profile %}
-  {% if page.title and page.url != "/" %}{% capture full_title %}{{ page.title }} | {{ p.name }}{% endcapture %}{% else %}{% capture full_title %}{{ p.name }}, {{ p.credentials }} | Social Work Researcher{% endcapture %}{% endif %}
+  {% if page.title %}{% capture full_title %}{{ page.title }} | {{ p.name }}{% endcapture %}{% else %}{% capture full_title %}{{ p.name }}, {{ p.credentials }} | Social Work Researcher{% endcapture %}{% endif %}
   <title>{{ full_title | strip }}</title>
   <meta name="description" content="{{ page.description | default: site.description | strip_newlines | strip }}">
   <meta name="author" content="{{ p.name }}">
@@ -13,10 +13,11 @@
   <meta property="og:title" content="{{ full_title | strip }}">
   <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | strip }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="theme-color" content="#f4f1ea">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>

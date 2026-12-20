@@ -1,0 +1,33 @@
+{% assign pubs = site.data.publications %}
+<section class="section" id="publications" aria-labelledby="pubs-title">
+  <div class="container">
+    <div class="split">
+      <div class="split-head">
+        <h2 class="display-2" id="pubs-title">Publications</h2>
+        <p class="muted small">Bold indicates Juan Wang.</p>
+      </div>
+      <div class="split-body">
+        <h3 class="label-head">Peer-Reviewed Articles</h3>
+        <ul class="cite-list">
+          {% for pub in pubs %}{% if pub.status == "published" or pub.status == "in_press" %}{% include citation.html pub=pub %}{% endif %}{% endfor %}
+        </ul>
+
+        <h3 class="label-head">Under Review</h3>
+        <ul class="cite-list">
+          {% for pub in pubs %}{% if pub.status == "under_review" %}{% include citation.html pub=pub %}{% endif %}{% endfor %}
+        </ul>
+
+        <h3 class="label-head" id="presentations">Conference Presentations</h3>
+        {% assign by_year = site.data.presentations | group_by: "year" %}
+        {% for group in by_year %}
+          {% if forloop.index == 3 %}<details class="more"><summary>Earlier presentations</summary>{% endif %}
+          <p class="year-head">{{ group.name }}</p>
+          <ul class="cite-list">
+            {% for item in group.items %}{% include presentation.html item=item %}{% endfor %}
+          </ul>
+          {% if forloop.last and forloop.index >= 3 %}</details>{% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

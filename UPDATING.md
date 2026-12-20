@@ -36,7 +36,6 @@ Copy a block and edit it. `status` controls which section it appears in:
 - Your name (`Wang, J.`) is **bolded automatically**.
 - **When a paper is accepted:** change `under_review` → `in_press` and set `year: "in press"`.
 - **When it is published:** change to `published`, add the year, volume, pages and DOI.
-- **Home page:** add `featured: true` to any entry to show it under "Featured publications" on the home page; remove the line to take it off.
 - Manuscripts in progress are intentionally not listed on the site. Add a paper once it is under review.
 - Note: if the repository is public, everything in these files is visible on GitHub, so only add what you're happy to share.
 
@@ -61,11 +60,11 @@ Add to `courses:` or `guest_lectures:` (newest first), following the existing pa
 
 ## Add an award, fellowship, or grant — `_data/awards.yml`
 
-`honors:` appear on the About page; `grants:` appear on the Research page under "Funded research".
+`honors:` appear in the About section; `grants:` appear in the Research section under "Funded Research".
 
 ## Update "Upcoming" — `_data/news.yml`
 
-The home page lists upcoming work only (presentations, talks, events), soonest first.
+The rose band near the top of the page lists upcoming work only (presentations, talks, events), soonest first.
 Give each item a `month: "YYYY-MM"`; it hides itself after that month ends, and the
 whole list disappears if nothing upcoming remains. Use `*asterisks*` for italics.
 
@@ -76,14 +75,17 @@ whole list disappears if nothing upcoming remains. Use `*asterisks*` for italics
 
 ## Add academic profile links — `_data/profile.yml`
 
-- Profiles: paste full URLs into `google_scholar`, `orcid`, `researchgate`, `linkedin` or `university_profile`. Links appear in the footer and on the Contact page; blank ones stay hidden.
+- Profiles: paste full URLs into `google_scholar`, `orcid`, `researchgate`, `linkedin` or `university_profile`. Links appear in the Contact section; blank ones stay hidden.
 
 ## Edit page text
 
-The prose on each page (introductions, research themes, bio) is in the page files
-at the top level: `index.html`, `about.html`, `research.html`, `teaching.html`, `contact.html`.
-Edit the text between the `<p>` … `</p>` tags.
+The site is one page made of sections. Their prose (the intro, your bio, the research
+overview, the teaching line) lives in `_includes/sections/`: `hero.html`, `about.html`,
+`research.html`, `teaching.html` and `contact.html`. Edit the text between the `<p>` … `</p>` tags.
 
-## Add or remove a page in the menu
+## Reorder, hide, or add sections
 
-Edit `_data/navigation.yml`.
+- Order of sections: the list of `include` lines in `index.html`.
+- Menu items: `_data/navigation.yml` (each `id` must match a section's `id`).
+- Long lists stay tidy automatically: presentations older than the two most recent
+  years, and earlier research projects, sit behind "Earlier …" toggles.

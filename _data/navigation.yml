@@ -1,13 +1,12 @@
-# Top navigation. Reorder, rename, or remove items here.
-- title: Home
-  url: /
+# Top navigation: each item scrolls to a section of the single page.
+# "id" must match the id of a section in index.html.
 - title: About
-  url: /about/
+  id: about
 - title: Research
-  url: /research/
+  id: research
 - title: Publications
-  url: /publications/
+  id: publications
 - title: Teaching
-  url: /teaching/
+  id: teaching
 - title: Contact
-  url: /contact/
+  id: contact
