@@ -1,0 +1,38 @@
+---
+layout: page
+title: Teaching
+lead: "Teaching research methods and quantitative analysis to social work and social science students."
+description: "Teaching experience of Juan Wang in social work research methods and quantitative methods."
+---
+<section class="section-tight">
+  <div class="prose">
+    <p>Juan has co-taught the required research methods course in the Master of Social Work program at the University of South Carolina and served as a teaching assistant in the ICPSR Summer Program in Quantitative Methods at the University of Michigan. She has also completed a certificate in Teaching and Learning with Generative Artificial Intelligence through the USC Center for Teaching Excellence.</p>
+    {% comment %}
+    PLACEHOLDER: add a short statement of your teaching interests or approach here
+    (for example, the courses you are prepared to teach). None was included in the
+    source materials, so this site does not describe one.
+    {% endcomment %}
+  </div>
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Courses</h2>
+  <div class="course-list">
+    {% for c in site.data.teaching.courses %}
+    <article class="course">
+      <p class="muted small">{{ c.term }} · {{ c.role }}</p>
+      <h3>{{ c.course }}</h3>
+      <p>{{ c.context }}<br><span class="muted">{{ c.institution }}</span></p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Guest lectures</h2>
+  <ul class="timeline">
+    {% for g in site.data.teaching.guest_lectures %}
+    <li><span class="tl-date">{{ g.date }}</span><div><strong>{{ g.title }}</strong><br><span class="muted">{{ g.institution }}</span></div></li>
+    {% endfor %}
+  </ul>
+</section>

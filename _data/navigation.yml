@@ -1,0 +1,13 @@
+# Top navigation. Reorder, rename, or remove items here.
+- title: Home
+  url: /
+- title: About
+  url: /about/
+- title: Research
+  url: /research/
+- title: Publications
+  url: /publications/
+- title: Teaching
+  url: /teaching/
+- title: Contact
+  url: /contact/

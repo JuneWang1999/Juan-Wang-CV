@@ -1,0 +1,111 @@
+# ---------------------------------------------------------------
+# CONFERENCE PRESENTATIONS — newest first.
+# Fields: authors, year, month, title, format, event, location
+# Optional: symposium (title of the symposium a contribution belongs to)
+# Items dated after today are labelled "Upcoming" automatically.
+# ---------------------------------------------------------------
+- authors: "Wang, J., Chowdhury, S., & Seay, K. D."
+  year: 2027
+  month: "April"
+  title: "Rethinking exclusionary discipline in early childhood education: A conceptual model centering educator agency"
+  format: "Poster presentation"
+  event: "Society for Research in Child Development Biennial Meeting"
+  location: "Atlanta, GA, United States"
+
+- authors: "Wang, J."
+  year: 2027
+  month: "April"
+  title: "Areas of worklife, burnout, and intent to leave among center-based early childhood teachers"
+  format: "Poster presentation"
+  event: "Society for Research in Child Development Biennial Meeting"
+  location: "Atlanta, GA, United States"
+
+- authors: "Wang, J., Corbin, D., & Shapiro, C. J."
+  year: 2027
+  month: "January"
+  title: "The least supported workforce: Understanding professional support among home-based child care providers serving infants and toddlers"
+  format: "Oral presentation"
+  event: "Society for Social Work and Research (SSWR) Annual Conference"
+  location: "San Francisco, CA"
+
+- authors: "Shapiro, C., Dixon, E., Collier, T., Wang, J., & Corbin, D."
+  year: 2027
+  month: "January"
+  title: "Implementation of evidence-based parenting supports in elementary school settings: A descriptive, exploratory study"
+  format: "Symposium contribution"
+  symposium: "The Impact of Settings on Delivery of School Mental Health Services and Supports"
+  event: "Society for Social Work and Research (SSWR) 31st Annual Conference"
+  location: "San Francisco, CA"
+
+- authors: "Shapiro, C., Corbin, D., Dixon, E., Collier, T., & Wang, J."
+  year: 2027
+  month: "January"
+  title: "The impact of school settings on implementation of evidence-based parenting programs: A comparative case study"
+  format: "Symposium contribution"
+  symposium: "The Impact of Settings on Delivery of School Mental Health Services and Supports"
+  event: "Society for Social Work and Research (SSWR) 31st Annual Conference"
+  location: "San Francisco, CA"
+
+- authors: "Wang, J., & Seay, K. D."
+  year: 2026
+  month: "August"
+  title: "ACEs, child behavior, and parents' child care–related work disruptions"
+  format: "Poster presentation"
+  event: "American Psychological Association Annual Convention (APA)"
+  location: "Washington, DC"
+
+- authors: "Wang, J., Namateng, M., Wang, F., Seay, K. D., & Hock, R."
+  year: 2026
+  month: "June"
+  title: "Infant and Early Childhood Mental Health Consultation for reducing expulsion: A systematic review"
+  format: "Individual poster presentation"
+  event: "33rd Association of Professionals Solving the Abuse of Children (APSAC) Colloquium"
+  location: "New Orleans, LA"
+
+- authors: "Wang, J., Corbin, D., & Shapiro, C. J."
+  year: 2026
+  month: "April"
+  title: "The interplay among home-based child care provider depressive symptoms, perceived professional support, and use of expulsion: A mixed methods study"
+  format: "Poster presentation"
+  event: "Discover USC"
+  location: "Columbia, SC"
+
+- authors: "Wang, F., Wang, J., Xue, Y., Li, X., Sun, Q., Gao, R., & Dunn, K."
+  year: 2026
+  month: "April"
+  title: "Effectiveness of emotion regulation-related interventions for teachers: A meta-analysis"
+  format: "Oral presentation"
+  event: "American Educational Research Association (AERA) Annual Meeting"
+  location: "Los Angeles, CA"
+
+- authors: "Wang, J., Fram, M., Collier, T., Shapiro, C. J., & Sharp, J."
+  year: 2025
+  month: "May"
+  title: "Training needs among new infant and toddler child care teachers: A mixed-method study"
+  format: "Individual poster presentation"
+  event: "Society for Research in Child Development (SRCD) Biennial Meeting"
+  location: "Minneapolis, MN"
+
+- authors: "Childs, T. M., Raju, S., Shapiro, C. J., Collins, C., Owens, C., & Wang, J."
+  year: 2025
+  month: "March"
+  title: "The original adverse childhood experiences (ACEs) and everything under the sun: Preliminary findings from a systematic review of expanded ACEs"
+  format: ""
+  event: "National Association of Social Workers, Missouri Chapter"
+  location: ""
+
+- authors: "Wang, J., Shapiro, C., & Wooten, N. R."
+  year: 2025
+  month: "January"
+  title: "Prevalence and factors associated with expulsion in center-based child care settings across two national surveys: An exploration of policy impacts"
+  format: "Oral presentation"
+  event: "Society for Social Work and Research (SSWR) Annual Conference"
+  location: "Seattle, WA"
+
+- authors: "Shapiro, C., Collins, C., Collier, T., Wang, J., & Owens, C."
+  year: 2024
+  month: "August"
+  title: "Implementation of Brief Triple P interventions in school settings"
+  format: "Oral presentation"
+  event: "Children's Trust of South Carolina Building Hope for Children Conference"
+  location: "Greenville, SC"

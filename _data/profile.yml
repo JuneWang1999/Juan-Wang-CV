@@ -1,0 +1,18 @@
+# Basic information shown across the site.
+name: "Juan Wang"
+credentials: "MSW"
+pronouns: "she/her"          # From your short bio's wording. Delete this line to hide it.
+position: "PhD Student"
+department: "College of Social Work"
+institution: "University of South Carolina"
+email: "JW251@email.sc.edu"
+office_address: "1512 Pendleton St., Columbia, SC 29208"   # Institutional address, as listed on your CV.
+
+# Academic profiles. PLACEHOLDERS: none were provided in your materials.
+# Paste a full URL to show a link; anything left blank stays hidden.
+profiles:
+  google_scholar: ""
+  orcid: ""
+  researchgate: ""
+  linkedin: ""
+  university_profile: ""

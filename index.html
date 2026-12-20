@@ -1,0 +1,60 @@
+---
+layout: default
+title: Home
+---
+{% assign p = site.data.profile %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">{{ p.position }} · {{ p.department }}, {{ p.institution }}</p>
+      <h1>{{ p.name }}<span class="cred">, {{ p.credentials }}</span></h1>
+      <p class="lead">I study how early care and education can become more inclusive for young children and for the adults who care for them. My research examines why children are expelled or suspended from child care, and how support for early childhood educators and families can help prevent it.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">Explore my research</a>
+        <a class="btn btn-ghost" href="{{ '/publications/' | relative_url }}">View publications</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Research focus</h2>
+    <div class="card-grid">
+      <article class="card">
+        <h3>Exclusionary discipline in early care</h3>
+        <p>Expulsion and suspension in child care: how often they happen, which program and educator factors are linked to them, and how policy shapes them.</p>
+      </article>
+      <article class="card">
+        <h3>Early childhood workforce well-being</h3>
+        <p>Burnout, depressive symptoms, training needs, and professional supports among early educators, including home-based child care providers.</p>
+      </article>
+      <article class="card">
+        <h3>Families, parenting &amp; adversity</h3>
+        <p>Adverse childhood experiences, parenting supports, and the links between child care and family well-being, studied through a child and family policy lens.</p>
+      </article>
+    </div>
+    <p class="more-link"><a href="{{ '/research/' | relative_url }}">More about my research &rarr;</a></p>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container two-col">
+    <div>
+      <h2 class="section-title">Recent &amp; upcoming</h2>
+      <ul class="news">
+        {% for n in site.data.news %}
+        <li><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="section-title">Featured publications</h2>
+      {% assign featured = site.data.publications | where: "featured", true %}
+      <ul class="cite-list featured">
+        {% for pub in featured %}{% include citation.html pub=pub %}{% endfor %}
+      </ul>
+      <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications &amp; presentations &rarr;</a></p>
+    </div>
+  </div>
+</section>

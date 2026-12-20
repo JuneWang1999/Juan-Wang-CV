@@ -1,0 +1,74 @@
+---
+layout: page
+title: Research
+eyebrow: Research program
+lead: "My research asks how early care and education settings can include every young child, and what educators and families need to make that possible."
+description: "Research by Juan Wang on early childhood expulsion and suspension, early childhood workforce well-being, mental health consultation, and families."
+---
+<section class="section-tight">
+  <div class="prose">
+    <p>Expulsion and suspension remove young children from early learning at a critical period of development. My work examines these exclusionary practices alongside the conditions that shape them, including educator well-being, access to professional support, program climate, and the adversity that children and families bring with them. I use national survey data, mixed methods, and systematic reviews and meta-analyses, with the aim of informing child and family policy and practice.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Research themes</h2>
+  <div class="theme-list">
+    <article class="theme">
+      <h3>Exclusionary discipline in early care and education</h3>
+      <p>How common expulsion is in center-based and home-based child care, which provider and program factors are associated with it, and how policy may influence it. This work includes analyses of the 2012 and 2019 National Survey of Early Care and Education and a conceptual model of exclusionary discipline that centers educator agency.</p>
+    </article>
+    <article class="theme">
+      <h3>Early childhood workforce well-being and professional supports</h3>
+      <p>Burnout, depressive symptoms, areas of worklife, and intent to leave among early childhood educators, and the training and professional supports available to them, with particular attention to home-based child care providers serving infants and toddlers.</p>
+    </article>
+    <article class="theme">
+      <h3>Infant and early childhood mental health consultation</h3>
+      <p>Evidence on infant and early childhood mental health consultation as a strategy for reducing expulsion, reviewed through the RE-AIM framework, as well as interventions that support teachers' emotion regulation.</p>
+    </article>
+    <article class="theme">
+      <h3>Families, parenting, and adverse childhood experiences</h3>
+      <p>Adverse childhood experiences and child behavior in relation to parents' child care–related work disruptions; and the implementation of evidence-based parenting supports in schools.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Funded research</h2>
+  {% for g in site.data.awards.grants %}
+  <div class="feature-box">
+    <p class="muted small">{{ g.years }} · {{ g.name }} ({{ g.role }}) · {{ g.amount }}</p>
+    <h3>{{ g.project }}</h3>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Research projects</h2>
+  <ul class="timeline">
+    {% for pr in site.data.projects %}{% if pr.current %}
+    <li><span class="tl-date">{{ pr.years }}</span><div><strong>{{ pr.title }}</strong><br><span class="muted">{{ pr.role }} · PI: {{ pr.pi }}<br>{{ pr.org }}</span></div></li>
+    {% endif %}{% endfor %}
+  </ul>
+  <details class="earlier">
+    <summary>Earlier research</summary>
+    <ul class="timeline">
+      {% for pr in site.data.projects %}{% unless pr.current %}
+      <li><span class="tl-date">{{ pr.years }}</span><div><strong>{{ pr.title }}</strong><br><span class="muted">{{ pr.role }} · PI: {{ pr.pi }}<br>{{ pr.org }}</span></div></li>
+      {% endunless %}{% endfor %}
+    </ul>
+  </details>
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Engaged scholarship</h2>
+  <ul class="cite-list">
+    {% assign reports = site.data.publications | where: "status", "report" %}
+    {% for pub in reports %}{% include citation.html pub=pub %}{% endfor %}
+  </ul>
+</section>
+
+<section class="section-tight">
+  <h2 class="section-title">Methods &amp; tools</h2>
+  <p>Quantitative analysis in R and Stata (proficient) and Python (basic); qualitative analysis in NVivo and ATLAS.ti; data collection with REDCap.</p>
+</section>

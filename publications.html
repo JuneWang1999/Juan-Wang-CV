@@ -1,0 +1,47 @@
+---
+layout: page
+title: Publications &amp; Presentations
+eyebrow: Scholarship
+lead: "Peer-reviewed articles, manuscripts under review, reports, and conference presentations."
+description: "Publications and conference presentations by Juan Wang."
+---
+{% assign pubs = site.data.publications %}
+<nav class="jump" aria-label="Jump to section">
+  <a href="#peer-reviewed">Peer-reviewed</a>
+  <a href="#under-review">Under review</a>
+  <a href="#reports">Reports</a>
+  <a href="#presentations">Presentations</a>
+</nav>
+<p class="small muted">Bold indicates Juan Wang.{% if site.data.profile.profiles.google_scholar != "" %} See also <a href="{{ site.data.profile.profiles.google_scholar }}">Google Scholar</a>.{% endif %}</p>
+
+<section id="peer-reviewed" class="pub-section">
+  <h2 class="section-title">Peer-reviewed publications</h2>
+  <ul class="cite-list">
+    {% for pub in pubs %}{% if pub.status == "published" or pub.status == "in_press" %}{% include citation.html pub=pub %}{% endif %}{% endfor %}
+  </ul>
+</section>
+
+<section id="under-review" class="pub-section">
+  <h2 class="section-title">Manuscripts under review</h2>
+  <ul class="cite-list">
+    {% for pub in pubs %}{% if pub.status == "under_review" %}{% include citation.html pub=pub %}{% endif %}{% endfor %}
+  </ul>
+</section>
+
+<section id="reports" class="pub-section">
+  <h2 class="section-title">Reports</h2>
+  <ul class="cite-list">
+    {% for pub in pubs %}{% if pub.status == "report" %}{% include citation.html pub=pub %}{% endif %}{% endfor %}
+  </ul>
+</section>
+
+<section id="presentations" class="pub-section">
+  <h2 class="section-title">Conference presentations</h2>
+  {% assign by_year = site.data.presentations | group_by: "year" %}
+  {% for group in by_year %}
+  <h3 class="year-head">{{ group.name }}</h3>
+  <ul class="cite-list">
+    {% for item in group.items %}{% include presentation.html item=item %}{% endfor %}
+  </ul>
+  {% endfor %}
+</section>

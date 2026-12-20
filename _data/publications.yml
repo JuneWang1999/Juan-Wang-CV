@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------
+# PUBLICATIONS
+# status must be one of: published | in_press | under_review | report
+# Your name (set in _config.yml as citation_name) is bolded automatically.
+# Optional fields: volume, issue, pages, doi, url, note
+# To add a new item, copy an existing block and edit it.
+# When a paper moves from "under review" to "in press", just change its status.
+# ---------------------------------------------------------------
+
+# Entries marked "featured: true" appear on the home page.
+
+# --- Peer-reviewed: published ---------------------------------
+- status: published
+  authors: "Wang, J., Shapiro, C. J., Collier, T., & Sharp, J."
+  year: "2026"
+  title: "Examining the relationships among child care providers' knowledge of child development, burnout, organizational climate, and expulsion risk: A brief report"
+  venue: "Infant Mental Health Journal"
+  volume: "47"
+  pages: "e70087"
+  doi: "10.1002/imhj.70087"
+  featured: true
+
+# --- Peer-reviewed: in press ----------------------------------
+- status: in_press
+  authors: "Wang, J., & Seay, K. D."
+  year: "in press"
+  title: "Adverse childhood experiences, child behavioral problems, and child care–related work disruptions: Variations by family structures"
+  venue: "Families in Society: The Journal of Contemporary Social Services"
+  featured: true
+  doi: ""   # PLACEHOLDER: add DOI when available
+
+- status: in_press
+  authors: "Wang, J., Kilincci, E., An, Z. G., & Shapiro, C. J."
+  year: "in press"
+  title: "Expulsion in center-based child care: Center-level reporting and associated factors based on the 2012 and 2019 National Survey of Early Care and Education"
+  venue: "Early Childhood Education Journal"
+  featured: true
+  doi: ""   # PLACEHOLDER: add DOI when available
+
+# --- Under review ---------------------------------------------
+- status: under_review
+  authors: "Shapiro, C. J., Childs, T. M., Owens, C., Wang, J., Collins, C., & Raju, S."
+  year: "2026"
+  title: "Expanded adverse childhood experiences (ACEs): A systematic review"
+  venue: "Child Psychiatry & Human Development"
+
+- status: under_review
+  authors: "Wang, J., Namateng, M., Wang, F., Seay, K. D., & Hock, R."
+  year: "2026"
+  title: "Addressing expulsion through infant and early childhood mental health consultation: A systematic review using the RE-AIM framework"
+  venue: "Journal of Educational and Psychological Consultation"
+
+- status: under_review
+  authors: "Wang, F., Xue, Y., Wang, J., Li, X., Duffy, M., & Dunn, K."
+  year: "2026"
+  title: "Effectiveness of emotion regulation-related interventions for teachers: A meta-analysis"
+  venue: "Educational Psychology Review"
+
+- status: under_review
+  authors: "Corbin, D. P., Wang, J., & Shapiro, C. J."
+  year: "2026"
+  title: "Using the Theory of Planned Behavior to explain the implementation of an evidence-based parenting intervention in middle and high schools: A qualitative exploratory study"
+  venue: "American Journal of Community Psychology"
+
+# --- Reports / engaged scholarship ----------------------------
+- status: report
+  authors: "Shapiro, C., Collier, T., Corbin, D., & Wang, J."
+  year: "2026"
+  title: "Evidence-based psychosocial interventions for youth and families: A landscape survey of behavioral health providers in South Carolina"
+  note: "Report prepared for the South Carolina Department of Social Services"
+  venue: "Institute for Families in Society, College of Social Work, University of South Carolina"
+  url: ""   # PLACEHOLDER: add a link if the report is publicly available

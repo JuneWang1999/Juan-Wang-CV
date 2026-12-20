@@ -1,0 +1,11 @@
+{% assign pr = include.item %}
+{% capture me %}<strong class="me">{{ site.citation_name }}</strong>{% endcapture %}
+<li class="cite" data-event-date="{{ pr.month }} {{ pr.year }}">
+  <p>
+    {{ pr.authors | replace: site.citation_name, me }}
+    ({{ pr.year }}{% if pr.month %}, {{ pr.month }}{% endif %}).
+    <em>{{ pr.title }}</em>{% if pr.format != "" and pr.format %} [{{ pr.format }}]{% endif %}.
+    {% if pr.symposium %}In <em>{{ pr.symposium }}</em> [Symposium].{% endif %}
+    {{ pr.event }}{% if pr.location != "" and pr.location %}, {{ pr.location }}{% endif %}.
+  </p>
+</li>

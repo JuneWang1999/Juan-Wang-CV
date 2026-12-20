@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------
+# TEACHING — newest first.
+# role: e.g. Instructor of Record, Co-Instructor, Teaching Assistant
+# ---------------------------------------------------------------
+courses:
+  - term: "Summer 2026"
+    role: "Teaching Assistant"
+    course: "Race, Ethnicity, and Quantitative Methods II"
+    context: "ICPSR Summer Program in Quantitative Methods"
+    institution: "University of Michigan, Institute for Social Research"
+
+  - term: "Fall 2025"
+    role: "Co-Instructor"
+    course: "Social Work Research Methodologies"
+    context: "Master of Social Work required course"
+    institution: "University of South Carolina, College of Social Work"
+
+guest_lectures:
+  - date: "October 2026"
+    title: "Planning and design of dissertation research"
+    institution: "University of South Carolina, College of Social Work"

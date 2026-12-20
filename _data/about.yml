@@ -1,0 +1,32 @@
+education:
+  - year: "Expected May 2028"
+    degree: "Ph.D., Social Work"
+    school: "University of South Carolina"
+  - year: "2023"
+    degree: "M.S.W., Social Policy"
+    school: "Renmin University of China"
+  - year: "2021"
+    degree: "Bachelor of Social Work"
+    school: "Northwest A&F University"
+
+service:
+  - years: "2025–2026"
+    text: "PhD Program Committee Student Representative, USC College of Social Work"
+  - years: "2025"
+    text: "Reviewer, Discover USC"
+  - years: "2024–2025"
+    text: "Mentoring Subcommittee Member, SSWR Doctoral Student Committee"
+
+memberships:
+  - "Society for Social Work and Research"
+  - "Society for Research in Child Development"
+  - "Asian Pacific Islanders Social Work Educators Association"
+  - "Association of Professionals Solving the Abuse of Children"
+
+skills:
+  - label: "Software"
+    text: "R and Stata (proficient); Python (basic); NVivo, ATLAS.ti, REDCap"
+  - label: "Languages"
+    text: "Mandarin Chinese (native), English (fluent)"
+  - label: "Certificates"
+    text: "Teaching and Learning with Generative Artificial Intelligence (USC Center for Teaching Excellence); Skills, Habits, and Research Program for Graduate Students (SHARPGrads); CITI Program Human Subjects Research"

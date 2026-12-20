@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------
+# Site settings. Personal details and profile links live in
+# _data/profile.yml; publications etc. live in the other _data files.
+# ---------------------------------------------------------------
+title: "Juan Wang, MSW"
+description: >-
+  Juan Wang is a PhD student in social work at the University of South Carolina
+  whose research focuses on inclusive early care and education, early childhood
+  expulsion and suspension, and supports for early childhood educators and families.
+
+# If the repository is named "junewang1999.github.io", set baseurl to "".
+# For a project site (github.io/Juan-Wang-CV), keep it as below.
+url: "https://junewang1999.github.io"
+baseurl: "/Juan-Wang-CV"
+
+# Your name exactly as it appears in author lists. It is shown in bold
+# automatically in publications and presentations.
+citation_name: "Wang, J."
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
+  - UPDATING.md
+  - CONTENT_REVIEW.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache

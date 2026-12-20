@@ -1,0 +1,20 @@
+{% comment %}Renders one publication from _data/publications.yml. Usage: include citation.html pub=item{% endcomment %}
+{% assign pub = include.pub %}
+{% capture me %}<strong class="me">{{ site.citation_name }}</strong>{% endcapture %}
+<li class="cite">
+  <p>
+    {{ pub.authors | replace: site.citation_name, me }}
+    ({{ pub.year }}).
+    {% if pub.status == "report" %}<em>{{ pub.title }}</em>{% if pub.note %} [{{ pub.note }}]{% endif %}. {{ pub.venue }}.
+    {% else %}{{ pub.title }}. <em>{{ pub.venue }}</em>{% if pub.volume %}, <em>{{ pub.volume }}</em>{% if pub.issue %}({{ pub.issue }}){% endif %}{% endif %}{% if pub.pages %}, {{ pub.pages }}{% endif %}.
+    {% endif %}
+  </p>
+  {% assign has_doi = false %}{% if pub.doi and pub.doi != "" %}{% assign has_doi = true %}{% endif %}
+  {% assign has_url = false %}{% if pub.url and pub.url != "" %}{% assign has_url = true %}{% endif %}
+  {% if has_doi or has_url %}
+  <p class="cite-links">
+    {% if has_doi %}<a class="pill-link" href="https://doi.org/{{ pub.doi }}" rel="noopener">DOI: {{ pub.doi }}</a>{% endif %}
+    {% if has_url %}<a class="pill-link" href="{{ pub.url }}" rel="noopener">View</a>{% endif %}
+  </p>
+  {% endif %}
+</li>

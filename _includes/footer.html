@@ -1,0 +1,16 @@
+{% assign p = site.data.profile %}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-name">{{ p.name }}, {{ p.credentials }}</p>
+      <p>{{ p.position }}, {{ p.department }}<br>{{ p.institution }}</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:{{ p.email }}">{{ p.email }}</a>
+      {% include profile-links.html %}
+    </div>
+  </div>
+  <div class="container footer-meta">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ p.name }}</p>
+  </div>
+</footer>
