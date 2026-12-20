@@ -1,12 +1,10 @@
-# "Recent & Upcoming" list on the home page. Newest first.
-# Keep this to roughly 4–6 items; older items can simply be deleted.
-- date: "April 2027"
-  text: "Two poster presentations at the Society for Research in Child Development Biennial Meeting, Atlanta, GA."
+# "Upcoming" list on the home page — upcoming work only, soonest first.
+# "month" (YYYY-MM) is when the item happens: once that month has ended,
+# the item hides itself automatically. Delete old items whenever convenient.
+# Use *asterisks* for italics.
 - date: "January 2027"
-  text: "Oral presentation on professional support among home-based child care providers at the SSWR Annual Conference, San Francisco, CA. Recipient of a 2027 SSWR Doctoral Student Travel Award."
-- date: "2026"
-  text: "Brief report on child care providers' burnout, organizational climate, and expulsion risk published in the *Infant Mental Health Journal*."
-- date: "Summer 2026"
-  text: "Teaching Assistant for Race, Ethnicity, and Quantitative Methods II at the ICPSR Summer Program in Quantitative Methods, University of Michigan."
-- date: "2025–2026"
-  text: "Awarded a SPARC Graduate Research Grant (PI) for a mixed-methods study of home-based child care providers."
+  month: "2027-01"
+  text: "Oral presentation on professional support among home-based child care providers serving infants and toddlers, plus two co-authored symposium contributions, at the SSWR Annual Conference, San Francisco, CA. Recipient of a 2027 SSWR Doctoral Student Travel Award."
+- date: "April 2027"
+  month: "2027-04"
+  text: "Two poster presentations at the Society for Research in Child Development Biennial Meeting, Atlanta, GA: a conceptual model of exclusionary discipline centering educator agency, and a study of areas of worklife, burnout, and intent to leave among center-based early childhood teachers."

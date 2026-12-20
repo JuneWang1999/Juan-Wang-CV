@@ -36,5 +36,5 @@ short bio and the CV (dated 12/18); nothing was added from outside sources.
 - **No separate Professional Experience section, as you asked.** Research assistantships appear on the Research page as research projects. The two social work internships (2019 and 2022) are not shown.
 - **Per your requests:** no downloadable CV, no headshot, and manuscripts in progress are not shown (they were also removed from the data files, since a public repository would expose them). The home page features the published article and both in-press articles.
 - **Combined sections.** Publications and presentations share a page. Honors, service, memberships and skills sit on About.
-- **"Recent & upcoming" items** on the home page were written from CV entries. Their wording is timeless, so they won't read as out of date, but please refresh the list now and then.
+- **Home page "Upcoming" list** shows only upcoming work (SSWR January 2027, SRCD April 2027), drawn from the CV. Items hide themselves once their month has passed.
 - **Short bio on About.** Your bio is reproduced almost verbatim as a copy-ready "Short bio" box, changing only "positive parenting program" to "programs". Please confirm or revert this change.

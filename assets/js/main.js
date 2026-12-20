@@ -28,4 +28,17 @@
       if (p) p.appendChild(badge);
     }
   });
+
+  // Home page: hide "Upcoming" items whose month has ended; hide the list if none remain.
+  document.querySelectorAll('[data-month]').forEach(function (li) {
+    var parts = li.getAttribute('data-month').split('-');
+    var end = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10), 0, 23, 59, 59);
+    if (!isNaN(end) && end < now) li.remove();
+  });
+  var up = document.getElementById('upcoming');
+  if (up && !up.querySelector('li')) {
+    up.remove();
+    var lower = document.getElementById('home-lower');
+    if (lower) lower.classList.remove('two-col');
+  }
 })();

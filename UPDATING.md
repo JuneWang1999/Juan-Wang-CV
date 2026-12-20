@@ -63,10 +63,11 @@ Add to `courses:` or `guest_lectures:` (newest first), following the existing pa
 
 `honors:` appear on the About page; `grants:` appear on the Research page under "Funded research".
 
-## Update "Recent & upcoming" — `_data/news.yml`
+## Update "Upcoming" — `_data/news.yml`
 
-Short items shown on the home page, newest first. Keep about 4–6 and delete old ones.
-Use `*asterisks*` for italics (e.g. journal names).
+The home page lists upcoming work only (presentations, talks, events), soonest first.
+Give each item a `month: "YYYY-MM"`; it hides itself after that month ends, and the
+whole list disappears if nothing upcoming remains. Use `*asterisks*` for italics.
 
 ## Research projects, service, memberships, skills
 

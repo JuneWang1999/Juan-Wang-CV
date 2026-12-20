@@ -39,12 +39,12 @@ title: Home
 </section>
 
 <section class="section section-alt">
-  <div class="container two-col">
-    <div>
-      <h2 class="section-title">Recent &amp; upcoming</h2>
+  <div class="container two-col" id="home-lower">
+    <div id="upcoming">
+      <h2 class="section-title">Upcoming</h2>
       <ul class="news">
         {% for n in site.data.news %}
-        <li><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+        <li data-month="{{ n.month }}"><span class="news-date">{{ n.date }}</span><span class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
         {% endfor %}
       </ul>
     </div>
